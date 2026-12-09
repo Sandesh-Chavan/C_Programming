@@ -1,0 +1,31 @@
+
+#include<stdio.h>
+
+void StrLwrX(char *str)
+{
+    int iCnt = 0;
+
+    while(str[iCnt] != '\0')
+    {
+        if(str[iCnt] >= 'A' && str[iCnt] <= 'Z')
+        {
+            str[iCnt] = str[iCnt] + 32;
+        }
+
+        iCnt++;
+    }
+}
+
+int main()
+{
+    char Arr[100];
+
+    printf("Enter String: ");
+    fgets(Arr, sizeof(Arr), stdin);
+
+    StrLwrX(Arr);
+
+    printf("Output: %s", Arr);
+
+    return 0;
+}
